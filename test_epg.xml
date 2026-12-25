@@ -12,405 +12,10 @@
 		<display-name>Deal or No Deal</display-name>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='10089317'&amp;EntityType='Item'&amp;EntityId='570813'&amp;Width=127&amp;Height=59" />
 	</channel>
-	<programme channel="558278" start="20261224150437 +0000" stop="20261224160622 +0000">
-		<title>MasterChef Australia Season 06 - Offsite Challenge: Wedding Anniversary at Ascot House</title>
-		<desc>The contestants arrive at Melbourne to celebrate a diamond jubilee wedding anniversary with no food.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18211191'&amp;EntityType='LinearSchedule'&amp;EntityId='c2d3eed8-785c-46e3-a468-077a2e0307df'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558278" start="20261224160622 +0000" stop="20261224170811 +0000">
-		<title>MasterChef Australia Season 06 - Elimination Challenge</title>
-		<desc>The losing team from the off-site challenge go head-to-head to keep their place in the competition.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18211203'&amp;EntityType='LinearSchedule'&amp;EntityId='a4f8e995-3c20-499a-975b-42733ac725b3'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558278" start="20261224170811 +0000" stop="20261224183927 +0000">
-		<title>MasterChef Australia Season 06 - Mystery Box: Marco Pierre White</title>
-		<desc>The contestants are stunned to find the Godfather of modern cooking, Marco Pierre White, waiting for them.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18211239'&amp;EntityType='LinearSchedule'&amp;EntityId='12e4a629-fc33-49b9-8f03-34e3996de618'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558278" start="20261224183927 +0000" stop="20261224194056 +0000">
-		<title>MasterChef Australia Season 10 - Butchery Elimination Challenge</title>
-		<desc>It’s the elimination after yesterday’s epic Team Challenge.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18211207'&amp;EntityType='LinearSchedule'&amp;EntityId='8fa1844d-02c6-4b81-8cea-9378e855a345'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558278" start="20261224194056 +0000" stop="20261224210617 +0000">
-		<title>MasterChef Australia Season 10 - South Australia Farmers' Invention Test &amp; Victoria Square Market Stall Service Challenge</title>
-		<desc>The contestants are not in the kitchen but across the border in the beautiful state of South Australia.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18211247'&amp;EntityType='LinearSchedule'&amp;EntityId='e1968aca-60bb-4c3c-a8b8-f957593081dd'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558278" start="20261224210617 +0000" stop="20261224220238 +0000">
-		<title>MasterChef Australia Season 10 - Pressure Test: Brendan Wessels' Lemon Meringue Pie</title>
-		<desc>It’s the morning following a massive night at the Adelaide markets</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18211219'&amp;EntityType='LinearSchedule'&amp;EntityId='fe5dffdd-0d3e-48fd-aab7-dbd9f80577b5'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558278" start="20261224220238 +0000" stop="20261224225944 +0000">
-		<title>MasterChef Australia Season 10 - Immunity Challenge: Jin Choi</title>
-		<desc>Contestants arrive at the beautiful Mount Lofty House in the Adelaide Hills for today’s Immunity Challenge.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18211243'&amp;EntityType='LinearSchedule'&amp;EntityId='ad88e310-c324-4db9-a0a9-0a70d0ddd733'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558278" start="20261224225944 +0000" stop="20261224235339 +0000">
-		<title>MasterChef New Zealand Season 01 - A Day At The Races</title>
-		<desc>The Top 10 contestants have a day at the races at Ellerslie.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18211223'&amp;EntityType='LinearSchedule'&amp;EntityId='52441a8d-e35f-4606-8e8f-c91e693f1cf5'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558278" start="20261224235339 +0000" stop="20261225011415 +0000">
-		<title>MasterChef Australia Season 07 - Marco Pierre White Team Challenge</title>
-		<desc>As promised, Marco Pierre White returns to see how far the contestants have come.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18211211'&amp;EntityType='LinearSchedule'&amp;EntityId='6a64f431-980d-45a8-8e47-ef61b00ccaec'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558278" start="20261225011415 +0000" stop="20261225023721 +0000">
-		<title>MasterChef Australia Season 05 - Premiere</title>
-		<desc>22 contestants are welcomed to Melbourne with their first challenge at the MCG.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232534'&amp;EntityType='LinearSchedule'&amp;EntityId='c4148246-9e33-42de-849a-49ae85b4c54e'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558278" start="20261225023721 +0000" stop="20261225033104 +0000">
-		<title>MasterChef Australia Season 05 - Offsite Challenge 3: Meals on Wheels</title>
-		<desc>In a Car Rally Team Challenge, teams were tasked with creating the perfect Club Sandwiches with Chips.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232684'&amp;EntityType='LinearSchedule'&amp;EntityId='654e9094-bdbb-4d93-bf48-267d0b62cdac'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558278" start="20261225033104 +0000" stop="20261225042445 +0000">
-		<title>MasterChef Australia Season 05 - Pressure Test 4</title>
-		<desc>Three teams are asked to recreate Heston's classic Royal Jubilee trifle.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232702'&amp;EntityType='LinearSchedule'&amp;EntityId='a9110a3a-f9bd-42f6-a156-7403d69ce7c2'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558278" start="20261225042445 +0000" stop="20261225051730 +0000">
-		<title>MasterChef Australia Season 05 - Fast Food Mystery Box Challenge</title>
-		<desc>In this Mystery Box Challenge, teams of contestants are tasked with re-inventing fast food favourites.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232713'&amp;EntityType='LinearSchedule'&amp;EntityId='c371570b-d309-4f44-acc9-e1de6e658f9e'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558278" start="20261225051730 +0000" stop="20261225061223 +0000">
-		<title>MasterChef Australia Season 05 - MasterClass 8</title>
-		<desc>In a seaside masterclass, they make mussels for lifeguards.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232549'&amp;EntityType='LinearSchedule'&amp;EntityId='f173a3d3-8dfc-4641-b090-d2d9acef8a7c'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558278" start="20261225061223 +0000" stop="20261225070555 +0000">
-		<title>MasterChef Australia Season 05 - Offsite Challenge 4</title>
-		<desc>The team challenge is to prepare a Medieval feast which includes a range of poultry and game birds.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232631'&amp;EntityType='LinearSchedule'&amp;EntityId='5dd4d0db-e5a1-4a09-9ef2-dbe4e9ddc2c7'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558278" start="20261225070555 +0000" stop="20261225075509 +0000">
-		<title>MasterChef Australia Season 05 - Elimination Challenge 8</title>
-		<desc>In an Elimination Challenge with a twist, Rishi, Jules and Samira face the first ever ingredients auction.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232562'&amp;EntityType='LinearSchedule'&amp;EntityId='a5e16e6b-37d5-4ab1-a3e9-145dc4a1b8f6'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558278" start="20261225075509 +0000" stop="20261225084437 +0000">
-		<title>MasterChef Australia Season 05 - Pressure Test 3</title>
-		<desc>Noelene joins Neha and Vern in a Pressure Test set by Kirsten Tibbles: the chocolate Lourous Cake.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232726'&amp;EntityType='LinearSchedule'&amp;EntityId='8ba3872f-a48d-49cb-8b2e-94b18d80de1d'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558278" start="20261225084437 +0000" stop="20261225093825 +0000">
-		<title>MasterChef Australia Season 05 - Heston: Masterclass</title>
-		<desc>Heston Blumenthal demonstrates how to make some of his favourite dishes in a masterclass.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232737'&amp;EntityType='LinearSchedule'&amp;EntityId='f912d1da-b520-4753-87fc-74ff6b4a2607'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558278" start="20261225093825 +0000" stop="20261225103558 +0000">
-		<title>MasterChef Australia Season 05 - Dubai Team Challenge</title>
-		<desc>In world food week, the contestants head to the souks of Dubai and create a banquet to be served to 36 Emirati.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232576'&amp;EntityType='LinearSchedule'&amp;EntityId='5940a4de-4246-480d-ab00-dca1abf2be61'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558278" start="20261225103558 +0000" stop="20261225112911 +0000">
-		<title>MasterChef Australia Season 05 - Offsite Challenge 5</title>
-		<desc>The amateur chef teams are split into Chinese and Mexican kitchens and need to deliver lunches.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232643'&amp;EntityType='LinearSchedule'&amp;EntityId='98c1378e-7e9d-46a2-928c-06519cf2b55e'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558278" start="20261225112911 +0000" stop="20261225122015 +0000">
-		<title>MasterChef Australia Season 05 - Elimination Challenge 10</title>
-		<desc>The Elimination Challenge requires 4 contestants to 'Hestonise' a dish of their choice.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232590'&amp;EntityType='LinearSchedule'&amp;EntityId='ef352e0b-0832-4346-a973-606adb294fd7'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558278" start="20261225122015 +0000" stop="20261225131512 +0000">
-		<title>MasterChef Australia Season 05 - MasterClass 7 - Cookalong with Curtis Stone</title>
-		<desc>Gary makes chicken curry, George tackles the club sandwich, and Curtis Stone does a salmon cookalong.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232689'&amp;EntityType='LinearSchedule'&amp;EntityId='ad347281-9768-4c4c-b746-96e09f8f1831'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558278" start="20261225131512 +0000" stop="20261225140517 +0000">
-		<title>MasterChef Australia Season 05 - Immunity Challenge 3</title>
-		<desc>The winning team from last night gets a shot at immunity by cooking against legendary Heston Blumenthal.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232607'&amp;EntityType='LinearSchedule'&amp;EntityId='15d24f16-5535-4010-9cc6-fb9eec26ef6f'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558278" start="20261225140517 +0000" stop="20261225145455 +0000">
-		<title>MasterChef Australia Season 05 - MasterClass 1</title>
-		<desc>Filmed in front of a live audience, George cooks calf's liver and Gary cooks a sour cherry dessert.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232619'&amp;EntityType='LinearSchedule'&amp;EntityId='beb14255-0987-4563-b3cb-a26887343fde'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558278" start="20261225145455 +0000" stop="20261225154429 +0000">
-		<title>MasterChef Australia Season 05 - Love Mystery Box Challenge</title>
-		<desc>11 contestants are tasked with filling an empty Mystery Box with ingredients they love, then swapping boxes.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232659'&amp;EntityType='LinearSchedule'&amp;EntityId='931166d3-e7c7-4295-8092-ba6a603e6808'&amp;Width=1280&amp;Height=720" />
-	</programme>
 	<programme channel="558278" start="20261225154429 +0000" stop="20261225163437 +0000">
 		<title>MasterChef Australia Season 05 - Date Night Team Challenge</title>
 		<desc>The Top 10 contestants face a team challenge: to cook a main course and a dessert for 50 first dates.</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232672'&amp;EntityType='LinearSchedule'&amp;EntityId='5af027d4-6e15-4076-96e5-2d3d58a47cba'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558258" start="20261224153223 +0000" stop="20261224171259 +0000">
-		<title>Fear Factor 2.0 USA - The Bees Are So Angry</title>
-		<desc>Five teams of two compete for $100,000 dollars on a five stunt, 2 hour spectacular.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18211062'&amp;EntityType='LinearSchedule'&amp;EntityId='86b8d3e4-78bb-4f74-b433-3dc69f89bc21'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558258" start="20261224171259 +0000" stop="20261224180707 +0000">
-		<title>Fear Factor USA - EP21</title>
-		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18211098'&amp;EntityType='LinearSchedule'&amp;EntityId='65d254ca-820f-41ab-9340-366ad2c26616'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558258" start="20261224180707 +0000" stop="20261224190110 +0000">
-		<title>Fear Factor USA - EP22</title>
-		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18211078'&amp;EntityType='LinearSchedule'&amp;EntityId='275a8ae3-f580-4a93-903c-9e1a7f2a28c7'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558258" start="20261224190110 +0000" stop="20261224202059 +0000">
-		<title>Fear Factor USA - EP23</title>
-		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18211094'&amp;EntityType='LinearSchedule'&amp;EntityId='d2911ae0-d844-49d1-9c8e-dcc5c090a3a8'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558258" start="20261224202059 +0000" stop="20261224211150 +0000">
-		<title>Fear Factor 2.0 USA - Broken Hearts &amp; Blood Baths</title>
-		<desc>Four teams of exes must deal with 3 stunts and each other.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18211082'&amp;EntityType='LinearSchedule'&amp;EntityId='76e9e904-f0af-4ff9-a9a1-dd604d2eec55'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558258" start="20261224211150 +0000" stop="20261224220041 +0000">
-		<title>Fear Factor 2.0 USA - Hee Haw! Hee Haw!</title>
-		<desc>Four sets of twins compete for $50,000 as they are electric shocked.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18211086'&amp;EntityType='LinearSchedule'&amp;EntityId='a2c0a323-7bfc-45f7-bc0a-e710937922e0'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558258" start="20261224220041 +0000" stop="20261224225132 +0000">
-		<title>Fear Factor 2.0 USA - Scorpion Tales</title>
-		<desc>Four teams of family members compete for $50,000 as they careen into a quarry full of live ammunition.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18211090'&amp;EntityType='LinearSchedule'&amp;EntityId='f57c888c-83bf-4edf-a299-3faf80c6b5f7'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558258" start="20261224225132 +0000" stop="20261225003213 +0000">
-		<title>Fear Factor 2.0 USA - Leeches &amp; Shaved Heads &amp; Tear Gas</title>
-		<desc>In a special 2 hour Fear Factor five teams of 2 are bungeed off a cliff while tied under a helicopter.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18211106'&amp;EntityType='LinearSchedule'&amp;EntityId='13442f9e-f1fb-4b7c-8388-76604afe9a58'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558258" start="20261225003213 +0000" stop="20261225012527 +0000">
-		<title>Fear Factor USA - EP19</title>
-		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232041'&amp;EntityType='LinearSchedule'&amp;EntityId='fff6ce56-13d4-4852-807d-e493956f7790'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558258" start="20261225012527 +0000" stop="20261225024445 +0000">
-		<title>Fear Factor USA - EP3</title>
-		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232202'&amp;EntityType='LinearSchedule'&amp;EntityId='7139f2e1-4606-4f43-badf-c1fba4e7fc48'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558258" start="20261225024445 +0000" stop="20261225033903 +0000">
-		<title>Fear Factor USA - EP1</title>
-		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232143'&amp;EntityType='LinearSchedule'&amp;EntityId='8ed58f31-ff21-4d74-9ca7-8fbd8decdc4a'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558258" start="20261225033903 +0000" stop="20261225045233 +0000">
-		<title>Fear Factor USA - EP7</title>
-		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232097'&amp;EntityType='LinearSchedule'&amp;EntityId='77480583-2cfb-4d31-bab4-d54b597549d4'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558258" start="20261225045233 +0000" stop="20261225054323 +0000">
-		<title>Fear Factor 2.0 USA - Tall Crappacino</title>
-		<desc>Four teams of two attempt to win $50,000.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232058'&amp;EntityType='LinearSchedule'&amp;EntityId='5d251889-5792-4031-a2a4-252bf855b7e7'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558258" start="20261225054323 +0000" stop="20261225063414 +0000">
-		<title>Fear Factor 2.0 USA - Roach Coach</title>
-		<desc>Four teams of two compete for $50,000 as they are locked in a cage and sunk underwater.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232128'&amp;EntityType='LinearSchedule'&amp;EntityId='5ac617fb-cdd3-4562-bc8b-1b1632df0046'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558258" start="20261225063414 +0000" stop="20261225072826 +0000">
-		<title>Fear Factor USA - EP18</title>
-		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232231'&amp;EntityType='LinearSchedule'&amp;EntityId='05e7c0d8-7e75-469c-8010-e776572171bd'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558258" start="20261225072826 +0000" stop="20261225082252 +0000">
-		<title>Fear Factor USA - EP8</title>
-		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232209'&amp;EntityType='LinearSchedule'&amp;EntityId='e949310a-d059-4548-9621-83e2b0ae4781'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558258" start="20261225082252 +0000" stop="20261225091742 +0000">
-		<title>Fear Factor 2.0 USA - Snake Bite</title>
-		<desc>Four couples compete for a grand prize of $50,000.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232105'&amp;EntityType='LinearSchedule'&amp;EntityId='76cd4fac-3138-4a1b-8655-fd77de0efe65'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558258" start="20261225091742 +0000" stop="20261225101157 +0000">
-		<title>Fear Factor USA - EP15</title>
-		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232073'&amp;EntityType='LinearSchedule'&amp;EntityId='06f98699-b6f6-41c9-a8d6-30104f9ffdd2'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558258" start="20261225101157 +0000" stop="20261225110610 +0000">
-		<title>Fear Factor USA - EP16</title>
-		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232157'&amp;EntityType='LinearSchedule'&amp;EntityId='767c42a7-ad47-471b-a7dd-687290893c19'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558258" start="20261225110610 +0000" stop="20261225124651 +0000">
-		<title>Fear Factor 2.0 USA - Leeches &amp; Shaved Heads &amp; Tear Gas</title>
-		<desc>In a special 2 hour Fear Factor five teams of 2 are bungeed off a cliff while tied under a helicopter.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232113'&amp;EntityType='LinearSchedule'&amp;EntityId='1d5c6d93-3ce6-4c9a-b847-f179d91641d4'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558258" start="20261225124651 +0000" stop="20261225133742 +0000">
-		<title>Fear Factor 2.0 USA - Scorpion Tales</title>
-		<desc>Four teams of family members compete for $50,000 as they careen into a quarry full of live ammunition.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232087'&amp;EntityType='LinearSchedule'&amp;EntityId='9a74eabc-ac79-44ca-b8c2-b94ccc807386'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558258" start="20261225133742 +0000" stop="20261225142833 +0000">
-		<title>Fear Factor 2.0 USA - Tall Crappacino</title>
-		<desc>Four teams of two attempt to win $50,000.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232222'&amp;EntityType='LinearSchedule'&amp;EntityId='cd3449ef-00db-4f3a-a554-9f49b42dff65'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558258" start="20261225142833 +0000" stop="20261225151924 +0000">
-		<title>Fear Factor 2.0 USA - Roach Coach</title>
-		<desc>Four teams of two compete for $50,000 as they are locked in a cage and sunk underwater.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232171'&amp;EntityType='LinearSchedule'&amp;EntityId='c484b280-71c4-470a-9502-9fcfe2559642'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="558258" start="20261225151924 +0000" stop="20261225170000 +0000">
-		<title>Fear Factor 2.0 USA - The Bees Are So Angry</title>
-		<desc>Five teams of two compete for $100,000 dollars on a five stunt, 2 hour spectacular.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232189'&amp;EntityType='LinearSchedule'&amp;EntityId='86c6a91d-da23-4f37-a959-87fdfb8e58b0'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261224151716 +0000" stop="20261224160358 +0000">
-		<title>Deal or No Deal USA - EP4</title>
-		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18185722'&amp;EntityType='LinearSchedule'&amp;EntityId='d57b7cfe-0fe6-4a64-b408-6bfd3c854238'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261224160358 +0000" stop="20261224165230 +0000">
-		<title>Deal or No Deal USA - EP27</title>
-		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18192061'&amp;EntityType='LinearSchedule'&amp;EntityId='3b1b2d7c-9866-4f23-a4e3-0a3777572576'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261224165230 +0000" stop="20261224174054 +0000">
-		<title>Deal or No Deal USA - EP7</title>
-		<desc>Seven $1 million cases are in the mix for a male nurse from Pennsylvania.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18192053'&amp;EntityType='LinearSchedule'&amp;EntityId='8cc1dfc7-19ce-458b-8b93-b88d94e1224c'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261224174054 +0000" stop="20261224182940 +0000">
-		<title>Deal or No Deal USA - EP38</title>
-		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18192065'&amp;EntityType='LinearSchedule'&amp;EntityId='2f10e4f3-b151-4eae-8915-f86d0b15ee26'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261224182940 +0000" stop="20261224191611 +0000">
-		<title>Deal or No Deal USA - EP20</title>
-		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18192073'&amp;EntityType='LinearSchedule'&amp;EntityId='65e30281-1c46-4907-adae-dabcd0557cfb'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261224191611 +0000" stop="20261224201007 +0000">
-		<title>Deal or No Deal USA - Looking For Luck (In All The Right Cases)</title>
-		<desc>Nurse Andrew Shelton declares himself the unluckiest person ever to combat The Banker.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18192077'&amp;EntityType='LinearSchedule'&amp;EntityId='d334a18d-68c3-4088-8b20-68308cde0318'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261224201007 +0000" stop="20261224205923 +0000">
-		<title>Deal or No Deal USA - EP4</title>
-		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18192057'&amp;EntityType='LinearSchedule'&amp;EntityId='05625a0a-bc78-4a76-b24c-ec4071eaa0da'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261224205923 +0000" stop="20261224214716 +0000">
-		<title>Deal or No Deal USA - EP67</title>
-		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18192069'&amp;EntityType='LinearSchedule'&amp;EntityId='08da7507-323d-4caa-9ad4-60a26769f814'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261224214716 +0000" stop="20261224223517 +0000">
-		<title>Deal or No Deal USA - EP30</title>
-		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18210889'&amp;EntityType='LinearSchedule'&amp;EntityId='cff16106-4363-4074-885c-915ee72d17a7'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261224223517 +0000" stop="20261224232227 +0000">
-		<title>Deal or No Deal USA - Head Over Heels</title>
-		<desc>Philadelphia’s Missy Silverman shakes up the stage with her boundless energy.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18210921'&amp;EntityType='LinearSchedule'&amp;EntityId='a29336d5-24f8-407c-ad69-9f2d5a62dca4'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261224232227 +0000" stop="20261225001158 +0000">
-		<title>Deal or No Deal USA - EP40</title>
-		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18210905'&amp;EntityType='LinearSchedule'&amp;EntityId='3ffc6677-cf45-4478-93ba-70776499d82e'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261225001158 +0000" stop="20261225005912 +0000">
-		<title>Deal or No Deal USA - Wall Street Warrior</title>
-		<desc>Lisa Glicksman knows exactly what kind of fight is needed to beat The Banker.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18210986'&amp;EntityType='LinearSchedule'&amp;EntityId='21d21cb8-14d5-45f4-a55e-6081dea47d86'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261225005912 +0000" stop="20261225014550 +0000">
-		<title>Deal or No Deal USA - EP11</title>
-		<desc>A teacher from Pennsylvania returns to finish her game.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18210925'&amp;EntityType='LinearSchedule'&amp;EntityId='665175c4-c1c1-464a-88b0-1447727d191d'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261225014550 +0000" stop="20261225023452 +0000">
-		<title>Deal or No Deal USA - Episodio 41</title>
-		<desc>Los concursantes tienen la oportunidad de ganar dinero, desde un centavo hasta un millón de dólares.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18210909'&amp;EntityType='LinearSchedule'&amp;EntityId='c24c3e0d-dcf5-486e-a18d-7c143aa16c8d'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261225023452 +0000" stop="20261225032348 +0000">
-		<title>Deal or No Deal USA - Flying High</title>
-		<desc>Poker player Shireen Mui goes all in against The Banker.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18210967'&amp;EntityType='LinearSchedule'&amp;EntityId='19f7410f-927b-435b-9734-32f0650b2a40'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261225032348 +0000" stop="20261225040714 +0000">
-		<title>Deal or No Deal USA - EP69</title>
-		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18210990'&amp;EntityType='LinearSchedule'&amp;EntityId='90ecd30f-6a54-43e9-a5c7-b88532879e20'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261225040714 +0000" stop="20261225045722 +0000">
-		<title>Deal or No Deal USA - EP54</title>
-		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18210994'&amp;EntityType='LinearSchedule'&amp;EntityId='20a8c6e5-da99-4e4e-afdb-5377a6d83cc7'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261225045722 +0000" stop="20261225054430 +0000">
-		<title>Deal or No Deal USA - EP37</title>
-		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18210917'&amp;EntityType='LinearSchedule'&amp;EntityId='73856f28-2b31-46d0-b250-985aacd31586'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261225054430 +0000" stop="20261225063236 +0000">
-		<title>Deal or No Deal USA - EP37</title>
-		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18210974'&amp;EntityType='LinearSchedule'&amp;EntityId='2884eee8-be2c-46bc-8ef3-49128f7342dd'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261225063236 +0000" stop="20261225080907 +0000">
-		<title>Deal or No Deal USA - EP51</title>
-		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18210944'&amp;EntityType='LinearSchedule'&amp;EntityId='2baa6daa-9107-447e-8d7e-596396ac7651'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261225080907 +0000" stop="20261225085547 +0000">
-		<title>Deal or No Deal USA - EP30</title>
-		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18210893'&amp;EntityType='LinearSchedule'&amp;EntityId='ffab479e-9a2a-4d54-82fe-d3e0fb2448c0'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261225085547 +0000" stop="20261225094423 +0000">
-		<title>Deal or No Deal USA - EP59</title>
-		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18210929'&amp;EntityType='LinearSchedule'&amp;EntityId='f667ef05-56dc-403d-ba73-d6bdc8adcf1e'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261225094423 +0000" stop="20261225103355 +0000">
-		<title>Deal or No Deal USA - EP11</title>
-		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18210913'&amp;EntityType='LinearSchedule'&amp;EntityId='38a9091f-228b-473b-a060-b33e8f282dea'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261225103355 +0000" stop="20261225112237 +0000">
-		<title>Deal or No Deal USA - EP5</title>
-		<desc>A pharmacy technician competes.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18210933'&amp;EntityType='LinearSchedule'&amp;EntityId='7277ef0f-a3a6-4a0d-a0a3-952e65e71f51'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261225112237 +0000" stop="20261225121224 +0000">
-		<title>Deal or No Deal USA - EP57</title>
-		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18210953'&amp;EntityType='LinearSchedule'&amp;EntityId='b4ad387e-d9d7-4794-adad-9febb3d21568'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261225121224 +0000" stop="20261225130025 +0000">
-		<title>Deal or No Deal USA - EP40</title>
-		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18210897'&amp;EntityType='LinearSchedule'&amp;EntityId='1366bb98-08c3-4d54-8835-7e9c2ef3559e'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261225130025 +0000" stop="20261225134659 +0000">
-		<title>Deal or No Deal USA - EP31</title>
-		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18210982'&amp;EntityType='LinearSchedule'&amp;EntityId='7bdc073d-4b7d-4085-88e5-24d36820a389'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261225134659 +0000" stop="20261225143458 +0000">
-		<title>Deal or No Deal USA - EP53</title>
-		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18210940'&amp;EntityType='LinearSchedule'&amp;EntityId='fe529f18-b350-4e66-a1ea-8d98d253b804'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261225143458 +0000" stop="20261225152338 +0000">
-		<title>Deal or No Deal USA - EP10</title>
-		<desc>A hot-dog merchant from Nevada and a teacher from Pennsylvania compete for the top prize.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18210901'&amp;EntityType='LinearSchedule'&amp;EntityId='9f7ecac8-8b5f-44f0-8eb7-1b308a078915'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="570813" start="20261225152338 +0000" stop="20261225161039 +0000">
-		<title>Deal or No Deal USA - EP48</title>
-		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18210978'&amp;EntityType='LinearSchedule'&amp;EntityId='bf6adc10-c748-4207-ad55-8f1517ad363f'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="558278" start="20261225163437 +0000" stop="20261225174038 +0000">
 		<title>MasterChef Australia Season 04 - Finals Week: Perfect Sauce for a Perfect Stake</title>
@@ -516,6 +121,11 @@
 		<title>MasterChef Australia Season 04 - Finals Week: Guillaume at Bennelong</title>
 		<desc>The remaining 6 contestants must prepare a dish at Bennelong, a Sydney Opera House restaurant.</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18255905'&amp;EntityType='LinearSchedule'&amp;EntityId='926ff08c-3d1e-45f6-a38d-1322155b5f5c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558258" start="20261225151924 +0000" stop="20261225170000 +0000">
+		<title>Fear Factor 2.0 USA - The Bees Are So Angry</title>
+		<desc>Five teams of two compete for $100,000 dollars on a five stunt, 2 hour spectacular.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18232189'&amp;EntityType='LinearSchedule'&amp;EntityId='86c6a91d-da23-4f37-a959-87fdfb8e58b0'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="558258" start="20261225170000 +0000" stop="20261225175417 +0000">
 		<title>Fear Factor USA - EP17</title>
@@ -641,6 +251,11 @@
 		<title>Fear Factor USA - EP25</title>
 		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18255763'&amp;EntityType='LinearSchedule'&amp;EntityId='aee440f3-d1e7-43bd-82fe-ffffc16c1a51'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="570813" start="20261225152338 +0000" stop="20261225161039 +0000">
+		<title>Deal or No Deal USA - EP48</title>
+		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18210978'&amp;EntityType='LinearSchedule'&amp;EntityId='bf6adc10-c748-4207-ad55-8f1517ad363f'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="570813" start="20261225161039 +0000" stop="20261225165740 +0000">
 		<title>Deal or No Deal USA - EP19</title>
@@ -781,5 +396,355 @@
 		<title>Deal or No Deal USA - EP26</title>
 		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18231801'&amp;EntityType='LinearSchedule'&amp;EntityId='a4af972d-c2c5-47c7-aca4-00990148a545'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558278" start="20261226162952 +0000" stop="20261226175050 +0000">
+		<title>MasterChef Australia Season 04 - Mystery Box: Fridge Ingredients</title>
+		<desc>Gary makes a shock announcement.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18255942'&amp;EntityType='LinearSchedule'&amp;EntityId='d3a83d4a-1af3-4a05-b011-074800397291'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558278" start="20261226175050 +0000" stop="20261226184857 +0000">
+		<title>MasterChef Australia Season 04 - Immunity Challenge: Antonio Carluccio</title>
+		<desc>Before Mindy and Alice face off in an immunity challenge, they enjoy a 'taste tour' of Florence.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18255946'&amp;EntityType='LinearSchedule'&amp;EntityId='ace66b62-613c-4dd9-9504-2a8b642232d1'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558278" start="20261226184857 +0000" stop="20261226195052 +0000">
+		<title>MasterChef Australia Season 04 - Offsite Challenge: Salamanca Market</title>
+		<desc>Tasmania Week begins with a four-team Market Stall Challenge, which took place at Salamanca Markets.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18255959'&amp;EntityType='LinearSchedule'&amp;EntityId='8d4f8ca4-c993-480e-b146-87380affb06c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558278" start="20261226195052 +0000" stop="20261226205727 +0000">
+		<title>MasterChef Australia Season 04 - Finals Week: Signature Dishes</title>
+		<desc>Each hopeful is paired with a culinary legend and has 90 minutes to produce a worthy signature dish.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18255917'&amp;EntityType='LinearSchedule'&amp;EntityId='75964b9a-26c6-48cd-9721-43b29a616203'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558278" start="20261226205727 +0000" stop="20261226215701 +0000">
+		<title>MasterChef Australia Season 04 - Pressure Test: Grant King</title>
+		<desc>Three of the hopefuls are challenged to cook crispy scaled snapper with calamari crackling.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18255909'&amp;EntityType='LinearSchedule'&amp;EntityId='874fc512-6191-479f-ace3-a7758f0c9dac'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558278" start="20261226215701 +0000" stop="20261226225857 +0000">
+		<title>MasterChef Australia Season 04 - Masterclass 10</title>
+		<desc>'Italy Week' concludes with another delicious masterclass.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18255913'&amp;EntityType='LinearSchedule'&amp;EntityId='f592b4c4-a93a-4edc-abfa-96c687698d07'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558278" start="20261226225857 +0000" stop="20261227000109 +0000">
+		<title>MasterChef Australia Season 08 - Team Challenge</title>
+		<desc>Guest chef Curtis Stone joins today's off-site team challenge.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18255929'&amp;EntityType='LinearSchedule'&amp;EntityId='c607caff-58e8-4214-9efd-b2eb28708a5c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558278" start="20261227000109 +0000" stop="20261227012753 +0000">
+		<title>MasterChef Australia Season 08 - Mystery Box Challenge: Ugly Ingredients &amp; Invention Test: Relay</title>
+		<desc>Today's mystery box challenge contains eight of the ugliest ingredients ever seen.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18255921'&amp;EntityType='LinearSchedule'&amp;EntityId='bff4c65f-f48f-4929-ab34-39b674a72363'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558278" start="20261227012753 +0000" stop="20261227021946 +0000">
+		<title>MasterChef New Zealand Season 03 - Auditions</title>
+		<desc>The hit local cooking competition is back, bigger and better than ever before.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18264899'&amp;EntityType='LinearSchedule'&amp;EntityId='eeeb737a-d5a3-46b3-b74c-609e29130331'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558278" start="20261227021946 +0000" stop="20261227031151 +0000">
+		<title>MasterChef New Zealand Season 03 - MasterClass #1</title>
+		<desc>MasterClass turns the tables and puts the MasterChef judges in the spotlight.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18264984'&amp;EntityType='LinearSchedule'&amp;EntityId='6c38013c-3d32-4bc1-a14f-537199fd234b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558278" start="20261227031151 +0000" stop="20261227043913 +0000">
+		<title>MasterChef Australia Season 09 - Mystery Box: Ben Shewry</title>
+		<desc>Contestants have 75 minutes to create a dish using ingredients from the mystery box.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18264935'&amp;EntityType='LinearSchedule'&amp;EntityId='ca04671c-9901-44f6-b1e7-d08ac4b4e857'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558278" start="20261227043913 +0000" stop="20261227054720 +0000">
+		<title>MasterChef Australia Season 09 - Elimination Challenge</title>
+		<desc>The bottom four contestants from the team challenge now must cook-off.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18264968'&amp;EntityType='LinearSchedule'&amp;EntityId='f3b2a6b4-ea4f-40f8-9dae-bc6b82ea7441'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558278" start="20261227054720 +0000" stop="20261227080807 +0000">
+		<title>MasterChef Australia Season 09 - EP964</title>
+		<desc>The Winners are Announced for MasterChef Australia Season 9!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18264960'&amp;EntityType='LinearSchedule'&amp;EntityId='7858b81e-95fa-48f3-a5fe-f59d03e15bfb'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558278" start="20261227080807 +0000" stop="20261227091038 +0000">
+		<title>MasterChef Australia Season 09 - Pressure Test: Kylie Millar</title>
+		<desc>The three least impressive contestants from the invention test cook-off.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18264908'&amp;EntityType='LinearSchedule'&amp;EntityId='8d32b6a4-2b50-4684-839c-5608175b50a5'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558278" start="20261227091038 +0000" stop="20261227101709 +0000">
+		<title>MasterChef Australia Season 09 - Immunity Challenge: Waffle Iron</title>
+		<desc>The three best performers from the invention test are now vying for a chance at immunity.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18264991'&amp;EntityType='LinearSchedule'&amp;EntityId='5264e934-ca52-4474-9e74-a58f8f68c95a'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558278" start="20261227101709 +0000" stop="20261227114626 +0000">
+		<title>MasterChef Australia Season 09 - Judges' Mystery Box Challenge and Invention Test</title>
+		<desc>Judges have placed their favourite ingredients into a mystery box and contestants will have to create a dish.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18264943'&amp;EntityType='LinearSchedule'&amp;EntityId='3835937b-ceaf-4f52-813e-8de7dfc29079'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558278" start="20261227114626 +0000" stop="20261227125010 +0000">
+		<title>MasterChef Australia Season 09 - Immunity Challenge</title>
+		<desc>The three best invention test performers now face a special souffle immunity challenge.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18264917'&amp;EntityType='LinearSchedule'&amp;EntityId='42e702a7-69f1-4bb1-8c6c-1389579f8ad6'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558278" start="20261227125010 +0000" stop="20261227134839 +0000">
+		<title>MasterChef Australia Season 09 - Pressure Test: Andy Bowdy's Rita cake</title>
+		<desc>The bottom three contestants now face a pressure test to recreate Andy Bowdy's Rita cake to avoid elimination.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18264926'&amp;EntityType='LinearSchedule'&amp;EntityId='eb40e8d4-f0b7-41d5-9e8a-7e79d46a5887'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558278" start="20261227134839 +0000" stop="20261227145131 +0000">
+		<title>MasterChef Australia Season 09 - Kappo-style Degustation Menu</title>
+		<desc>Each of the eight contestants will be part of an 8-course Kappo-style degustation.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18264976'&amp;EntityType='LinearSchedule'&amp;EntityId='d8599be1-1d43-462d-b328-39d60b6dda6e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558278" start="20261227145131 +0000" stop="20261227161921 +0000">
+		<title>MasterChef Australia Season 07 - Mystery Box Challenge: Five Tastes</title>
+		<desc>The contestants arrive at the MasterChef Australia kitchen to find Marco Pierre White there to greet them.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18264952'&amp;EntityType='LinearSchedule'&amp;EntityId='4418b8ae-caac-48e5-867f-0dbe6628f19f'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558258" start="20261226161209 +0000" stop="20261226170626 +0000">
+		<title>Fear Factor USA - EP26</title>
+		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18255811'&amp;EntityType='LinearSchedule'&amp;EntityId='146904f5-377e-4d88-8146-8f9462b77641'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558258" start="20261226170626 +0000" stop="20261226180031 +0000">
+		<title>Fear Factor USA - EP27</title>
+		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18255795'&amp;EntityType='LinearSchedule'&amp;EntityId='c3df04cd-f7e1-4922-9e4c-86a9711b7ef7'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558258" start="20261226180031 +0000" stop="20261226182812 +0000">
+		<title>Fear Factor USA - EP28</title>
+		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18255799'&amp;EntityType='LinearSchedule'&amp;EntityId='bfadb1db-d25d-42da-9e61-818200dbf1cf'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558258" start="20261226182812 +0000" stop="20261226192235 +0000">
+		<title>Fear Factor USA - EP29</title>
+		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18255803'&amp;EntityType='LinearSchedule'&amp;EntityId='11e99a81-5ffa-4555-84b3-ed753fed2886'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558258" start="20261226192235 +0000" stop="20261226210310 +0000">
+		<title>Fear Factor 2.0 USA - The Bees Are So Angry</title>
+		<desc>Five teams of two compete for $100,000 dollars on a five stunt, 2 hour spectacular.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18255807'&amp;EntityType='LinearSchedule'&amp;EntityId='68189b70-f365-4ba6-8cea-ae3a9716da23'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558258" start="20261226210310 +0000" stop="20261226224352 +0000">
+		<title>Fear Factor 2.0 USA - Leeches &amp; Shaved Heads &amp; Tear Gas</title>
+		<desc>In a special 2 hour Fear Factor five teams of 2 are bungeed off a cliff while tied under a helicopter.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18255823'&amp;EntityType='LinearSchedule'&amp;EntityId='39b6fe91-0225-4371-b901-10625ee5d999'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558258" start="20261226224352 +0000" stop="20261226233842 +0000">
+		<title>Fear Factor 2.0 USA - Snake Bite</title>
+		<desc>Four couples compete for a grand prize of $50,000.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18255827'&amp;EntityType='LinearSchedule'&amp;EntityId='81f164cb-3546-4b10-924e-f993e784dcfe'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558258" start="20261226233842 +0000" stop="20261227002933 +0000">
+		<title>Fear Factor 2.0 USA - Roach Coach</title>
+		<desc>Four teams of two compete for $50,000 as they are locked in a cage and sunk underwater.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18255815'&amp;EntityType='LinearSchedule'&amp;EntityId='948382da-ba47-4ffe-86d4-9fc91173378d'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558258" start="20261227002933 +0000" stop="20261227012135 +0000">
+		<title>Fear Factor USA - EP1</title>
+		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18264468'&amp;EntityType='LinearSchedule'&amp;EntityId='fbea8e78-687b-4daf-b1f4-db63ca8f9ee2'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558258" start="20261227012135 +0000" stop="20261227021339 +0000">
+		<title>Fear Factor USA - EP2</title>
+		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18264500'&amp;EntityType='LinearSchedule'&amp;EntityId='258d0068-bb62-4f54-b62c-deccbcfece54'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558258" start="20261227021339 +0000" stop="20261227030540 +0000">
+		<title>Fear Factor USA - EP3</title>
+		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18264570'&amp;EntityType='LinearSchedule'&amp;EntityId='851e08ab-daa9-4151-9019-d49bb94d356c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558258" start="20261227030540 +0000" stop="20261227035742 +0000">
+		<title>Fear Factor USA - EP4</title>
+		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18264509'&amp;EntityType='LinearSchedule'&amp;EntityId='f0122c94-5633-462d-9a3d-ce2c65434b49'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558258" start="20261227035742 +0000" stop="20261227044945 +0000">
+		<title>Fear Factor USA - EP5</title>
+		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18264477'&amp;EntityType='LinearSchedule'&amp;EntityId='6d47f6a2-5cbe-468b-a731-04a0872c5178'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558258" start="20261227044945 +0000" stop="20261227054148 +0000">
+		<title>Fear Factor USA - EP6</title>
+		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18264554'&amp;EntityType='LinearSchedule'&amp;EntityId='8f998946-2325-480e-a8f6-83d1ffd513da'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558258" start="20261227054148 +0000" stop="20261227072706 +0000">
+		<title>Fear Factor USA - EP7</title>
+		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18264518'&amp;EntityType='LinearSchedule'&amp;EntityId='396c46bb-3d88-4b7f-823e-1663dd25832b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558258" start="20261227072706 +0000" stop="20261227081910 +0000">
+		<title>Fear Factor USA - EP8</title>
+		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18264581'&amp;EntityType='LinearSchedule'&amp;EntityId='e4fba954-697e-4faf-b569-903fae3fb81b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558258" start="20261227081910 +0000" stop="20261227091113 +0000">
+		<title>Fear Factor USA - EP9</title>
+		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18264527'&amp;EntityType='LinearSchedule'&amp;EntityId='08cd5c82-7b7c-4695-a4ba-ee388dcfbd80'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558258" start="20261227091113 +0000" stop="20261227102855 +0000">
+		<title>Fear Factor USA - EP10</title>
+		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18264589'&amp;EntityType='LinearSchedule'&amp;EntityId='11c1735c-cdcb-48ba-88ab-7b3b2847dd2b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558258" start="20261227102855 +0000" stop="20261227113146 +0000">
+		<title>Fear Factor USA - EP11</title>
+		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18264597'&amp;EntityType='LinearSchedule'&amp;EntityId='4db18157-2528-4557-b90e-f5ad087671b8'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558258" start="20261227113146 +0000" stop="20261227122545 +0000">
+		<title>Fear Factor USA - EP12</title>
+		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18264485'&amp;EntityType='LinearSchedule'&amp;EntityId='e029872b-05a7-46f9-bea9-59fff84230e1'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558258" start="20261227122545 +0000" stop="20261227131734 +0000">
+		<title>Fear Factor USA - EP13</title>
+		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18264532'&amp;EntityType='LinearSchedule'&amp;EntityId='c3e96909-55f2-462d-9539-5a01a003df25'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558258" start="20261227131734 +0000" stop="20261227141122 +0000">
+		<title>Fear Factor USA - EP14</title>
+		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18264539'&amp;EntityType='LinearSchedule'&amp;EntityId='924e708b-cf64-4bd0-bef6-b4912f63fc5a'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558258" start="20261227141122 +0000" stop="20261227150310 +0000">
+		<title>Fear Factor USA - EP15</title>
+		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18264546'&amp;EntityType='LinearSchedule'&amp;EntityId='587344b0-5606-45bb-b701-c608714364ff'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558258" start="20261227150310 +0000" stop="20261227155457 +0000">
+		<title>Fear Factor USA - EP16</title>
+		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18264493'&amp;EntityType='LinearSchedule'&amp;EntityId='d5688b5a-0ad1-4e60-8daa-9bf4b37c10a1'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558258" start="20261227155457 +0000" stop="20261227165144 +0000">
+		<title>Fear Factor USA - EP17</title>
+		<desc>Fear Factor is the competition reality series in which contestants must face their fears.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18264563'&amp;EntityType='LinearSchedule'&amp;EntityId='7d5ea684-eb29-4400-a948-e604f0271c96'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="570813" start="20261226163556 +0000" stop="20261226180640 +0000">
+		<title>Deal or No Deal USA - EP16</title>
+		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18240926'&amp;EntityType='LinearSchedule'&amp;EntityId='0c0fb462-e88f-41ed-abf6-828b46041ff8'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="570813" start="20261226180640 +0000" stop="20261226192810 +0000">
+		<title>Deal or No Deal USA - EP39</title>
+		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18241499'&amp;EntityType='LinearSchedule'&amp;EntityId='8893058e-a9e9-4ca9-86fb-ac04ae588fa7'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="570813" start="20261226192810 +0000" stop="20261226210153 +0000">
+		<title>Deal or No Deal USA - EP17</title>
+		<desc>Tis the season for a potential million-dollar Christmas.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18241183'&amp;EntityType='LinearSchedule'&amp;EntityId='09e9ba9f-db5f-42fe-a238-095498d09be2'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="570813" start="20261226210153 +0000" stop="20261226214925 +0000">
+		<title>Deal or No Deal USA - EP27</title>
+		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18241170'&amp;EntityType='LinearSchedule'&amp;EntityId='74b120ed-dfe4-41dd-9b70-474423b2aa60'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="570813" start="20261226214925 +0000" stop="20261226223550 +0000">
+		<title>Deal or No Deal USA - EP15</title>
+		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18255627'&amp;EntityType='LinearSchedule'&amp;EntityId='7b51bd6f-fea9-4fda-b685-cefc3e38f3a8'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="570813" start="20261226223550 +0000" stop="20261226232321 +0000">
+		<title>Deal or No Deal USA - EP7</title>
+		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18255668'&amp;EntityType='LinearSchedule'&amp;EntityId='ac702d80-23e4-4b86-a438-65f4937d5d50'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="570813" start="20261226232321 +0000" stop="20261227004758 +0000">
+		<title>Deal or No Deal USA - EP48</title>
+		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18255688'&amp;EntityType='LinearSchedule'&amp;EntityId='3e98dd50-2ebf-4827-94f8-89f574c13f93'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="570813" start="20261227004758 +0000" stop="20261227013729 +0000">
+		<title>Deal or No Deal USA - Happy Howie Days</title>
+		<desc>Howie Mandel's hit game show is back after 10 years with a heart-warming holiday special.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18255692'&amp;EntityType='LinearSchedule'&amp;EntityId='24a6e4fa-0ce9-4652-ab36-f16998528ef3'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="570813" start="20261227013729 +0000" stop="20261227022528 +0000">
+		<title>Deal or No Deal USA - EP68</title>
+		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18255632'&amp;EntityType='LinearSchedule'&amp;EntityId='8566e72f-a86f-469e-947a-f72bbde5a2f1'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="570813" start="20261227022528 +0000" stop="20261227031324 +0000">
+		<title>Deal or No Deal USA - EP16</title>
+		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18255636'&amp;EntityType='LinearSchedule'&amp;EntityId='3b0b90c2-2cb7-4af3-9c53-58921dd41fcd'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="570813" start="20261227031324 +0000" stop="20261227040054 +0000">
+		<title>Deal or No Deal USA - Martinis for a Million</title>
+		<desc>Laura Siano plans to save, spend and share; this game comes with martinis and male models.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18255660'&amp;EntityType='LinearSchedule'&amp;EntityId='a03b0c2d-8f1b-4aae-b149-eb4d4af498ad'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="570813" start="20261227040054 +0000" stop="20261227044754 +0000">
+		<title>Deal or No Deal USA - EP29</title>
+		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18255664'&amp;EntityType='LinearSchedule'&amp;EntityId='e4b910a6-44d7-4475-8538-7fb70c599314'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="570813" start="20261227044754 +0000" stop="20261227053419 +0000">
+		<title>Deal or No Deal USA - EP21</title>
+		<desc>A New Jersey workingman plays for big bucks.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18255704'&amp;EntityType='LinearSchedule'&amp;EntityId='de2b0c9b-b74a-4d8a-a763-604d6f430e86'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="570813" start="20261227053419 +0000" stop="20261227062235 +0000">
+		<title>Deal or No Deal USA - EP15</title>
+		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18255652'&amp;EntityType='LinearSchedule'&amp;EntityId='7306fe0c-0ec3-4703-828b-b7b1494337c4'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="570813" start="20261227062235 +0000" stop="20261227071139 +0000">
+		<title>Deal or No Deal USA - EP17</title>
+		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18255696'&amp;EntityType='LinearSchedule'&amp;EntityId='f91662a0-b019-490b-8724-84c04158c789'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="570813" start="20261227071139 +0000" stop="20261227080038 +0000">
+		<title>Deal or No Deal USA - EP46</title>
+		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18255708'&amp;EntityType='LinearSchedule'&amp;EntityId='e3028a3a-2a9a-41ba-a5c1-acbd803aa273'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="570813" start="20261227080038 +0000" stop="20261227093421 +0000">
+		<title>Deal or No Deal USA - EP17</title>
+		<desc>Tis the season for a potential million-dollar Christmas.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18255684'&amp;EntityType='LinearSchedule'&amp;EntityId='83c55860-71f1-4d59-90b7-ea37e8fdc8f8'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="570813" start="20261227093421 +0000" stop="20261227102313 +0000">
+		<title>Deal or No Deal USA - Episodio 49</title>
+		<desc>Los concursantes tienen la oportunidad de ganar dinero, desde un centavo hasta un millón de dólares.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18255672'&amp;EntityType='LinearSchedule'&amp;EntityId='b1c89f5a-ccaa-4cd6-ab2d-b500f65b79b2'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="570813" start="20261227102313 +0000" stop="20261227111220 +0000">
+		<title>Deal or No Deal USA - EP44</title>
+		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18255640'&amp;EntityType='LinearSchedule'&amp;EntityId='62193cc0-be7c-41fe-84ca-26155441422c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="570813" start="20261227111220 +0000" stop="20261227120001 +0000">
+		<title>Deal or No Deal USA - EP28</title>
+		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18255644'&amp;EntityType='LinearSchedule'&amp;EntityId='13533db2-689e-4273-b3d9-b0701b9f1b55'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="570813" start="20261227120001 +0000" stop="20261227124610 +0000">
+		<title>Deal or No Deal USA - EP26</title>
+		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18255648'&amp;EntityType='LinearSchedule'&amp;EntityId='ece90cb0-a278-4551-b8f8-3a8bd7a8cff9'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="570813" start="20261227124610 +0000" stop="20261227133309 +0000">
+		<title>Deal or No Deal USA - EP50</title>
+		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18255676'&amp;EntityType='LinearSchedule'&amp;EntityId='bbed95c2-f8db-4ae8-bdbc-58074c4fc5e7'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="570813" start="20261227133309 +0000" stop="20261227142108 +0000">
+		<title>Deal or No Deal USA - EP38</title>
+		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18255700'&amp;EntityType='LinearSchedule'&amp;EntityId='c9ab54db-0339-4c45-a05d-4990e03f1ae9'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="570813" start="20261227142108 +0000" stop="20261227151319 +0000">
+		<title>Deal or No Deal USA - EP10</title>
+		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18255656'&amp;EntityType='LinearSchedule'&amp;EntityId='83460479-d7a2-431e-a278-4b28a2428478'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="570813" start="20261227151319 +0000" stop="20261227160026 +0000">
+		<title>Deal or No Deal USA - EP38</title>
+		<desc>Contestants get a chance to win money, from one penny to $1 million.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18255680'&amp;EntityType='LinearSchedule'&amp;EntityId='30411f5a-72b9-4fe5-8e40-2e8775178d02'&amp;Width=1280&amp;Height=720" />
 	</programme>
 </tv>
